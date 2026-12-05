@@ -1,0 +1,6 @@
+{
+  "name": "OpticAI",
+  "description": "Flagship computational camera with AI photo restoration, portrait segmentation, manual Pro controls, and smart gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

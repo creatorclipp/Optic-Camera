@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">OpticAI</string>
+    <string name="camera_permission_title">Camera Access Required</string>
+    <string name="camera_permission_rationale">OpticAI needs camera access to deliver live optical framing, manual Camera2 controls, and on-device AI enhancement.</string>
+    <string name="mic_permission_rationale">Microphone permission enables stereo audio capture in Video Mode.</string>
+    <string name="grant_permission">Enable Camera</string>
+    <string name="open_settings">Open App Settings</string>
+</resources>
