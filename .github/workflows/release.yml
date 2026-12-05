@@ -67,7 +67,7 @@ jobs:
         run: ./gradlew :app:assembleRelease :app:bundleRelease --no-configuration-cache --console=plain --stacktrace
 
       - name: Upload Release Artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: opticai-release-artifacts
           path: |
